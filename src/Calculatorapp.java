@@ -4,6 +4,7 @@ public class Calculatorapp {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("calculator  ");
+
         while(true){
             System.out.println("Enter operation ");
             String operation = scanner.next();
