@@ -2,9 +2,18 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/BookInformation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DayOfWeek1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Multiplication Table Generator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/PalindromeChecker" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/StudentGradeCalculator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/abc" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/calculator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/calculatorUsingMethod" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-week-1" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-week-2" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-week-3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/multiplication" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/number_guess" vcs="Git" />
   </component>
 </project>
