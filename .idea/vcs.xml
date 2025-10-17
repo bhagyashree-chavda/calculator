@@ -2,17 +2,32 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/2D Array Scoreboard" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/BankingApplication" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/BookInformation" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/DayOfWeek1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Employee Management System" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/FlightReservationSystem" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/LibraryOfMovies" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Multiplication Table Generator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Online Quiz System" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Online Store Inventory Management" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/OnlineQuiz" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/PalindromeChecker" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/School Library Borrowing System" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Shopping Cart" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/StringUtility" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Student Grade Tracker" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/StudentGradeCalculator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Word Counter Tool" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/abc" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/calculator" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/calculatorUsingMethod" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-week-1" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-week-2" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-week-3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/java-week-4" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/java-week-5" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/multiplication" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/number_guess" vcs="Git" />
   </component>
